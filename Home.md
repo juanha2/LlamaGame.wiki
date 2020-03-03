@@ -59,6 +59,7 @@ We can see that most of the colors are very cold and dark. Usually, these colors
 
 If we take in comparison the color palette of the movie Blade Runner (1982) which it is distinguished to have a cyberpunk environment we can see that it is very similar to our color palettes from “Shadowrun Returns”. The blue and purple accents of the neon lights and the darker and colder tones of the rest can be seen both in the scene shown below and some of the buildings. This is a good sign that we are achieving what we aimed for! 
 
+![](https://github.com/juanha2/LlamaGame/blob/master/LlamaGame/wiki%20prueba/49035874_306723026629008_9132388141146046464_n.jpg)
 > Note: To extract the color palettes from the images we have used an online color palette generator, link: https://www.canva.com/colors/color-palette-generator/
 
 
